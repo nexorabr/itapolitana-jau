@@ -1,0 +1,160 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Sorveteria Itapolitana · Jaú</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chango&family=Albert+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--az:#12307a;--noite:#0a1b45;--rosa:#e5236b;--ch:#fff8f0;--cer:#c8102e;--acai:#4b1c5e;--rosa-claro:#ffd3e2;--g:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:'Albert Sans',sans-serif;color:var(--noite);background:var(--ch);line-height:1.5;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.ch{font-family:'Chango',cursive;font-weight:400;line-height:1.05}
+section{padding:72px var(--g)}
+.in{max-width:1160px;margin:0 auto}
+.rot{display:inline-block;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+.btn,.peco{display:inline-block;background:var(--rosa);color:#fff;font-weight:700;text-decoration:none;padding:15px 26px;border-radius:999px;min-height:48px}
+.btn.al{background:#fff;color:var(--az)}
+/* topo */
+.topo{position:relative;background:var(--az);color:#fff;padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .foto{order:-1;aspect-ratio:4/3;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px var(--g) 80px;position:relative}
+.oval{display:inline-block;background:var(--rosa);color:#fff;border:4px solid #fff;border-radius:50%/50%;padding:8px 26px;font-family:'Chango';font-size:1.05rem;transform:rotate(-3deg);margin-bottom:20px}
+.topo h1{font-size:clamp(2.3rem,10vw,4.6rem);margin-bottom:18px}
+.topo h1 em{font-style:normal;color:var(--rosa-claro)}
+.topo p{max-width:30em;margin-bottom:26px;font-size:1.1rem}
+.topo .bt{display:flex;gap:12px;flex-wrap:wrap}
+.esc::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:28px;background:radial-gradient(circle at 20px 0,var(--rosa) 19px,transparent 20px) 0 0/40px 28px repeat-x}
+@media(min-width:900px){.topo{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:640px}.topo .foto{order:2;aspect-ratio:auto}.topo .tx{align-self:center;padding:60px var(--g) 90px}}
+/* faixa */
+.faixa{background:var(--rosa);color:#fff;padding:44px var(--g) 36px;text-align:center}
+.faixa .ch{font-size:clamp(2.4rem,9vw,4rem)}
+.faixa p{font-weight:600;margin-top:6px}
+/* vitrine */
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.dv h2,.hor h2{font-size:clamp(1.9rem,6.5vw,3rem);margin-bottom:12px}
+.vit .sub{max-width:34em;margin-bottom:36px}
+.pratos{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media(min-width:620px){.pratos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prato{background:#fff;border:3px solid var(--az);border-radius:28px 28px 28px 4px;padding:14px 14px 24px;position:relative;box-shadow:8px 8px 0 var(--rosa-claro)}
+.prato .pic{aspect-ratio:1/1;border-radius:18px 18px 18px 2px;overflow:hidden;background:var(--rosa-claro)}
+.prato .pic img{width:100%;height:100%;object-fit:cover}
+.prato .num{position:absolute;top:24px;left:24px;background:var(--rosa);color:#fff;font-family:'Chango';width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:3px solid #fff}
+.prato h3{font-size:1.55rem;color:var(--az);margin:18px 6px 8px}
+.prato p{margin:0 6px 18px}
+.prato .peco{margin-left:6px}
+/* casa */
+.casa{background:var(--noite);color:#fff;position:relative}
+.casa .let{border-radius:18px;overflow:hidden;margin-bottom:34px}
+.casa .let img{width:100%;aspect-ratio:2/1;object-fit:cover}
+.casa .duas{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;align-items:center}
+.casa .sal img{border-radius:18px;width:100%;aspect-ratio:1/1;object-fit:cover}
+.casa p{font-size:1.15rem;max-width:30em;margin-bottom:16px}
+.casa .rot{color:var(--rosa-claro)}
+.casa .ender{border-left:4px solid var(--rosa);padding-left:16px;font-weight:600}
+@media(min-width:860px){.casa .duas{grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}}
+/* galeria */
+.gal .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px}
+.gal figure{border-radius:20px;overflow:hidden;aspect-ratio:1/1;border:3px solid var(--az)}
+.gal figure img{width:100%;height:100%;object-fit:cover}
+.gal .l{grid-column:1/-1;aspect-ratio:16/9}
+@media(min-width:860px){.gal .gr{grid-template-columns:repeat(3,minmax(0,1fr))}.gal .l{grid-column:span 2;aspect-ratio:auto}}
+/* depoimentos */
+.dep{background:var(--acai);color:#fff}
+.dep .rot{color:var(--rosa-claro)}
+.deps{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin-top:28px}
+.dep blockquote{background:#fff;color:var(--noite);border-radius:24px;padding:28px;position:relative}
+.dep blockquote::before{content:"“";font-family:'Chango';color:var(--rosa);font-size:3.4rem;line-height:.6;display:block;margin-bottom:8px}
+.dep cite{display:block;margin-top:16px;font-style:normal;font-weight:700;color:var(--az)}
+.dep .est{color:var(--rosa);letter-spacing:.12em}
+@media(min-width:860px){.deps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* pedido */
+.ped{background:var(--rosa-claro)}
+.ped form{background:#fff;border:3px solid var(--az);border-radius:28px;padding:28px;max-width:720px;margin-top:22px}
+.ped fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.ped legend{font-family:'Chango';font-size:1.3rem;color:var(--az);margin-bottom:12px}
+.ped fieldset label{border:2px solid var(--az);border-radius:16px;padding:12px 14px;display:flex;align-items:center;font-weight:600;color:var(--az)}
+.ped label:has(:checked){background:var(--az);color:#fff}
+.ped label:has(:focus-visible){outline:3px solid var(--rosa);outline-offset:2px}
+.ped input[type=text]{border:2px solid var(--az);border-radius:14px;padding:10px 14px;margin:6px 0 16px;font-family:inherit}
+.ped [data-msg]{background:var(--ch);border-radius:14px;padding:14px;margin-bottom:18px;font-size:.98rem}
+.ped .btn{background:var(--rosa)}
+/* dúvidas */
+.dv .in{max-width:780px}
+details{border-bottom:2px solid var(--az)}
+summary{font-weight:700;font-size:1.1rem;color:var(--az);padding:10px 0}
+details p{padding:0 0 18px}
+/* horário */
+.hor{background:var(--az);color:#fff;padding-bottom:calc(72px + 90px)}
+.hor .rot{color:var(--rosa-claro)}
+.hor .cx{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+.hor ul{list-style:none;padding:0}
+.hor li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.3)}
+.hor .ch{color:var(--rosa-claro)}
+@media(min-width:860px){.hor .cx{grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}}
+/* botão fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.25);transform:translateY(170%);transition:transform .3s}
+.fixo.v{transform:none}
+@media(min-width:900px){.fixo{left:auto;width:auto}}
+</style></head><body>
+<header class="topo esc">
+<div class="foto"><img src="img/f1.jpg" alt="Banana split com três torres de chantilly e cereja" fetchpriority="high"></div>
+<div class="tx">
+<span class="oval" data-abre="0">Sorveteria Itapolitana</span>
+<h1 data-abre="1">Banana split <em>de verdade</em>, no centro de Jaú.</h1>
+<p data-abre="2">Banana split, casquinha-cesta, açaí e taças com calda, na R. Lourenço Prado, 330. Escolha o que vai hoje e peça pelo WhatsApp.</p>
+<div class="bt" data-abre="3" data-cta-topo><a data-btn data-botao-topo class="btn" target="_blank" rel="noopener" href="https://wa.me/5514991626939?text=Oi%2C%20Itapolitana%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Pedir no WhatsApp</a><a data-btn class="btn al" href="#vitrine">Ver o cardápio</a></div>
+</div></header>
+<div class="faixa"><div class="ch">4,8</div><p>777 avaliações no Google</p></div>
+<section class="vit" id="vitrine"><div class="in"><span class="rot" style="color:var(--rosa)">Para escolher</span><h2>O que sai do balcão</h2><p class="sub">Toque no prato que bateu a vontade: a mensagem já vai escrita. Preço e sabores do dia a gente passa na conversa.</p>
+<div class="pratos"><article class="prato" data-entra="foto"><div class="pic"><img src="img/f1.jpg" alt="Banana split" loading="lazy"></div><span class="num">01</span><h3>Banana split</h3><p>Três bolas, três torres de chantilly, cereja e casquinha no prato rosa.</p><a data-btn class="peco" target="_blank" rel="noopener" href="https://wa.me/5514991626939?text=Oi%2C%20Itapolitana%21%20Vim%20pelo%20site%20e%20quero%20Banana%20split.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir banana split</a></article>
+<article class="prato" data-entra="foto"><div class="pic"><img src="img/f2.jpg" alt="Casquinha-cesta" loading="lazy"></div><span class="num">02</span><h3>Casquinha-cesta</h3><p>Bolas clara e escura na cesta de casquinha, com calda e canudo de wafer.</p><a data-btn class="peco" target="_blank" rel="noopener" href="https://wa.me/5514991626939?text=Oi%2C%20Itapolitana%21%20Vim%20pelo%20site%20e%20quero%20Casquinha-cesta.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir casquinha-cesta</a></article>
+<article class="prato" data-entra="foto"><div class="pic"><img src="img/acai-real.jpg" alt="Açaí no copo" loading="lazy"></div><span class="num">03</span><h3>Açaí no copo</h3><p>Camadas de açaí e creme, confeitos coloridos e uma bola por cima.</p><a data-btn class="peco" target="_blank" rel="noopener" href="https://wa.me/5514991626939?text=Oi%2C%20Itapolitana%21%20Vim%20pelo%20site%20e%20quero%20A%C3%A7a%C3%AD%20no%20copo.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir açaí no copo</a></article>
+<article class="prato" data-entra="foto"><div class="pic"><img src="img/taca.jpg" alt="Taça com calda" loading="lazy"></div><span class="num">04</span><h3>Taça com calda</h3><p>Taça alta com calda vermelha, chantilly e cereja.</p><a data-btn class="peco" target="_blank" rel="noopener" href="https://wa.me/5514991626939?text=Oi%2C%20Itapolitana%21%20Vim%20pelo%20site%20e%20quero%20Ta%C3%A7a%20com%20calda%20vermelha.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir taça com calda</a></article>
+</div></div></section>
+<section class="casa"><div class="in"><div class="let" data-entra="foto"><div class="pic"><img src="img/f0.jpg" alt="Fachada e letreiro da Sorveteria Itapolitana" loading="lazy" style="object-position:50% 12%"></div></div>
+<div class="duas"><div><span class="rot">A casa</span><h2>Sorveteria de Jaú, de portas abertas</h2><p data-palavras>A fachada azul com o letreiro rosa em oval você já conhece. Lá dentro tem mesas, balcão e sorvete para tomar na hora.</p><p class="ender">R. Lourenço Prado, 330<br>Centro, Jaú - SP</p></div>
+<div class="sal" data-entra="foto"><div class="pic"><img src="img/f3.jpg" alt="Salão da sorveteria com mesas e balcão" loading="lazy" style="aspect-ratio:1/1;object-fit:cover;border-radius:18px"></div></div></div></div></section>
+<section class="gal"><div class="in"><span class="rot" style="color:var(--rosa)">Galeria</span><h2>De pertinho</h2>
+<div class="gr"><figure class="l"><img src="img/g-chantilly.jpg" alt="Torres de chantilly do banana split" loading="lazy"></figure>
+<figure><img src="img/g-bolas.jpg" alt="Bolas de sorvete na casquinha-cesta com calda" loading="lazy"></figure>
+<figure><img src="img/g-acai.jpg" alt="Açaí com confeitos coloridos" loading="lazy"></figure>
+<figure><img src="img/g-taca.jpg" alt="Chantilly e cereja da taça" loading="lazy"></figure>
+<figure><img src="img/g-balcao.jpg" alt="Balcão da sorveteria" loading="lazy"></figure>
+</div></div></section>
+<section class="dep"><div class="in"><span class="rot">Do Google</span><h2>Quem deu 5 estrelas</h2>
+<div class="deps">
+<blockquote data-entra="sobe">Ótimo ambiente e um sorvete delicioso com várias opções de saberes e sem valar no açaí que tb é muito bom, recomendo!<cite>Rodrigo L. <span class="est">★★★★★</span><br><small>no Google</small></cite></blockquote>
+<blockquote>Melhor sorveteria de Jaú! Sabor excelente, muita qualidade e atendimento nota 10, vou sempre com minha esposa e família! Estão de parabéns, muito bom!!!<cite>Igor H. <span class="est">★★★★★</span><br><small>no Google</small></cite></blockquote>
+<blockquote data-entra="sobe">Há uma boa variedade de sorvetes, e os sabores são muito bons! O atendimento é bem rápido e o ambiente é simples, muito limpo e organizado. O preço é justo pela qualidade do produto e serviço.<cite>Vinicius C. <span class="est">★★★★★</span><br><small>no Google</small></cite></blockquote>
+</div></div></section>
+<section class="ped"><div class="in"><span class="rot" style="color:var(--rosa)">Pedido</span><h2>Monte o seu pedido</h2><p>Marque o que bateu a vontade. A mensagem se escreve sozinha.</p>
+<form data-pedido="5514991626939" data-oi="Oi, Itapolitana! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="banana split">Banana split</label>
+<label><input type="checkbox" value="casquinha-cesta">Casquinha-cesta</label>
+<label><input type="checkbox" value="açaí no copo">Açaí no copo</label>
+<label><input type="checkbox" value="taça com calda vermelha">Taça com calda</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quantas pessoas, sabores que prefere">
+<p data-msg aria-live="polite">Oi, Itapolitana! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5514991626939" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="dv"><div class="in"><span class="rot" style="color:var(--rosa)">Dúvidas</span><h2>Perguntas rápidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer em "Monte o seu pedido" e toque em enviar: a conversa abre no WhatsApp da sorveteria com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, junto com os sabores do dia.</p></details>
+<details><summary>Onde fica?</summary><p>R. Lourenço Prado, 330, Centro, Jaú - SP.</p></details>
+<details><summary>Que horas abre?</summary><p>De segunda a domingo, das 10h às 22h45.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+</div></section>
+<section class="hor"><div class="in"><div class="cx"><div><span class="rot">Horário</span><h2>Abre todo dia</h2><ul><li><span>Segunda a domingo</span><b>10h às 22h45</b></li></ul></div>
+<div><span class="rot">Endereço</span><h2>Passa aqui</h2><p style="font-size:1.15rem;margin-bottom:20px">R. Lourenço Prado, 330<br>Centro, Jaú - SP, 17201-000</p><a data-btn class="btn" target="_blank" rel="noopener" href="https://wa.me/5514991626939?text=Oi%2C%20Itapolitana%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Chamar no WhatsApp</a></div></div></div></section>
+<a data-btn class="btn fixo" id="fx" target="_blank" rel="noopener" href="https://wa.me/5514991626939?text=Oi%2C%20Itapolitana%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',function(){document.getElementById('fx').classList.toggle('v',scrollY>innerHeight*.8)},{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
